@@ -5,55 +5,49 @@
       "172.66.170.170"
     ]
   },
-  "generated_at": "2026-12-21T17:04:11Z",
+  "generated_at": "2026-12-21T18:04:18Z",
   "hosts": {
     "acheron.iwara.tv": {
       "ips": [
         "151.115.90.2"
       ],
-      "seen": 1
+      "seen": 2
     },
     "aiko.iwara.tv": {
       "ips": [
         "151.115.89.228"
       ],
-      "seen": 2
+      "seen": 7
     },
     "asta.iwara.tv": {
       "ips": [
         "151.115.96.228"
       ],
-      "seen": 2
+      "seen": 3
     },
     "bailu.iwara.tv": {
       "ips": [
         "62.210.95.208"
       ],
-      "seen": 2
+      "seen": 3
     },
     "blade.iwara.tv": {
       "ips": [
         "151.115.97.14"
       ],
-      "seen": 3
+      "seen": 4
     },
     "bronya.iwara.tv": {
       "ips": [
         "151.115.97.15"
       ],
-      "seen": 9
-    },
-    "camellya.iwara.tv": {
-      "ips": [
-        "51.159.223.144"
-      ],
-      "seen": 3
+      "seen": 4
     },
     "clara.iwara.tv": {
       "ips": [
         "151.115.90.15"
       ],
-      "seen": 5
+      "seen": 7
     },
     "firefly.iwara.tv": {
       "ips": [
@@ -65,13 +59,13 @@
       "ips": [
         "151.115.90.5"
       ],
-      "seen": 5
+      "seen": 3
     },
     "herta.iwara.tv": {
       "ips": [
         "151.115.90.4"
       ],
-      "seen": 4
+      "seen": 3
     },
     "himeko.iwara.tv": {
       "ips": [
@@ -83,19 +77,19 @@
       "ips": [
         "151.115.97.5"
       ],
-      "seen": 8
+      "seen": 3
     },
     "jade.iwara.tv": {
       "ips": [
         "151.115.89.253"
       ],
-      "seen": 4
+      "seen": 5
     },
     "kafka.iwara.tv": {
       "ips": [
         "151.115.90.14"
       ],
-      "seen": 3
+      "seen": 2
     },
     "lumi.iwara.tv": {
       "ips": [
@@ -107,7 +101,7 @@
       "ips": [
         "151.115.97.4"
       ],
-      "seen": 7
+      "seen": 2
     },
     "naja.iwara.tv": {
       "ips": [
@@ -119,31 +113,31 @@
       "ips": [
         "62.210.173.43"
       ],
-      "seen": 2
+      "seen": 6
     },
     "phoebe.iwara.tv": {
       "ips": [
         "51.159.223.152"
       ],
-      "seen": 3
+      "seen": 5
     },
     "robin.iwara.tv": {
       "ips": [
         "151.115.90.24"
       ],
-      "seen": 3
+      "seen": 4
     },
     "silverwolf.iwara.tv": {
       "ips": [
         "51.159.223.77"
       ],
-      "seen": 4
+      "seen": 6
     },
     "sparkle.iwara.tv": {
       "ips": [
         "151.115.90.6"
       ],
-      "seen": 3
+      "seen": 2
     },
     "swan.iwara.tv": {
       "ips": [
@@ -155,13 +149,13 @@
       "ips": [
         "151.115.97.13"
       ],
-      "seen": 10
+      "seen": 6
     },
     "welt.iwara.tv": {
       "ips": [
         "151.115.97.11"
       ],
-      "seen": 4
+      "seen": 6
     },
     "youhu.iwara.tv": {
       "ips": [
@@ -173,19 +167,19 @@
       "ips": [
         "51.158.54.136"
       ],
-      "seen": 4
+      "seen": 6
     },
     "yukong.iwara.tv": {
       "ips": [
         "151.115.90.3"
       ],
-      "seen": 2
+      "seen": 4
     },
     "zani.iwara.tv": {
       "ips": [
         "51.158.205.223"
       ],
-      "seen": 6
+      "seen": 9
     }
   },
   "sampled_videos": 32,
